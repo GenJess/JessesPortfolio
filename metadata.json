@@ -1,0 +1,7 @@
+{
+  "name": "AgentJess Portfolio (ACTIVE)",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
